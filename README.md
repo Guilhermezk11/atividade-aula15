@@ -1,8 +1,10 @@
-# Atividade Aula 15
-## Testes e Qualidade de Software
+# Testes e Qualidade de Software --- Aula 15
 
--- Etapa 1: TDD e testes unitários.
--- Etapa 2: Testes de segurança.
--- Etapa 3: Testes de desempenho.
--- Etapa 4: Decisão final.
+Atividade prática sobre testes de software, utilizando:
 
+- **TDD:** testes unitários para cálculo de descontos.
+- **Segurança:** identificação de falhas de autenticação e acesso.
+- **Desempenho:** análise de carga, latência e erros.
+- **Lighthouse:** avaliação do desempenho do site.
+
+**Aluno:** Antonio Guilherme da Silva Nascimento  
