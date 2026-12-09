@@ -23,5 +23,5 @@
 
 **Etapa 3 — Desempenho:** Análise de carga, latência e err
 
-**Etapa 4 — Decisão final:** Avaliação do desempenho do site.
+**Etapa 4 — Decisão final:** Avaliação do desempenho do site, testei o site Amazon.
 
