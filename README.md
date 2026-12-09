@@ -25,6 +25,3 @@
 
 **Etapa 4 — Decisão final:** Avaliação do desempenho do site.
 
-
----
-*Projeto desenvolvido para fins acadêmicos.*
