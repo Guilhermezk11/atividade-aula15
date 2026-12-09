@@ -8,14 +8,14 @@
 - Analisar o desempenho do sistema.
 - Avaliar se o sistema está pronto para produção.
 
-## 📂 Estrutura do arquivo
+##  Estrutura do arquivo
 
 - `desconto.py` — Função para cálculo de descontos.
 - `test_desconto.py` — Testes unitários da função.
 - `Teste de Software.pdf` — Respostas e resultados dos testes
 
 
-## 📝 Etapas de Testes
+## Etapas de Testes
 
 **Etapa 1 — TDD:** Eestes unitários para cálculo de descontos.
 
