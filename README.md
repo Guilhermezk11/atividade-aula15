@@ -1,6 +1,6 @@
 # Atividade Aula 15 — Testes e Qualidade de Software
 
-##  Objetivos da Atividade
+## Objetivos da atividade
 
 - Aplicar a metodologia TDD (Test Driven Development).
 - Desenvolver testes unitários em Python.
@@ -8,20 +8,19 @@
 - Analisar o desempenho do sistema.
 - Avaliar se o sistema está pronto para produção.
 
-##  Estrutura do arquivo
+## Estrutura dos arquivos
 
-- `desconto.py` — Função para cálculo de descontos.
-- `test_desconto.py` — Testes unitários da função.
-- `Teste de Software.pdf` — Respostas e resultados dos testes
+- `desconto.py` — Contém a função responsável pelo cálculo de descontos.
+- `test_desconto.py` — Contém os testes unitários da função.
+- `Teste de Software.pdf` — Contém as respostas e os resultados dos testes.
 
+## Etapas realizadas
 
-## Etapas de Testes
+**Etapa 1 — TDD:** Criação de testes unitários para o cálculo de descontos, seguindo as etapas RED, GREEN e REFACTOR.
 
-**Etapa 1 — TDD:** Eestes unitários para cálculo de descontos.
+**Etapa 2 — Segurança:** Identificação de possíveis falhas de autenticação e problemas de acesso não autorizado.
 
-**Etapa 2 — Segurança:** Identificação de falhas de autenticação e acesso.
+**Etapa 3 — Desempenho:** Análise dos testes de carga, latência, vazão e taxa de erros, verificando como o sistema se comporta com vários usuários acessando ao mesmo tempo.
 
-**Etapa 3 — Desempenho:** Análise de carga, latência e err
-
-**Etapa 4 — Decisão final:** Avaliação do desempenho do site, testei o site Amazon.
+**Etapa 4 — Decisão final:** Avaliação geral do desempenho do sistema e dos resultados dos testes. Também utilizei o site da Amazon como exemplo para avaliar o desempenho de um site real por meio do Lighthouse.
 
