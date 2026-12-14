@@ -2,25 +2,34 @@
 
 ## Objetivos da atividade
 
-- Aplicar a metodologia TDD (Test Driven Development).
-- Desenvolver testes unitários em Python.
-- Identificar possíveis falhas de segurança.
-- Analisar o desempenho do sistema.
-- Avaliar se o sistema está pronto para produção.
+O objetivo foi colocar em prática os conhecimentos sobre testes e qualidade de software, identificando possíveis erros, falhas de segurança e problemas de desempenho.
 
 ## Estrutura dos arquivos
 
-- `desconto.py` — Contém a função responsável pelo cálculo de descontos.
-- `test_desconto.py` — Contém os testes unitários da função.
-- `Teste de Software.pdf` — Contém as respostas e os resultados dos testes.
+- `desconto.py` — Função responsável pelo cálculo de descontos.
+- `test_desconto.py` — Arquivo com os testes unitários da função.
+- `Teste de Software.pdf` — Contém as respostas e os resultados da atividade.
 
 ## Etapas realizadas
 
-**Etapa 1 — TDD:** Criação de testes unitários para o cálculo de descontos, seguindo as etapas RED, GREEN e REFACTOR.
+### Etapa 1 — TDD
 
-**Etapa 2 — Segurança:** Identificação de possíveis falhas de autenticação e problemas de acesso não autorizado.
+Foi desenvolvida uma função em Python para calcular os descontos. Foram criados cinco testes para verificar diferentes valores de compra, incluindo valores negativos e limites de desconto.
 
-**Etapa 3 — Desempenho:** Análise dos testes de carga, latência, vazão e taxa de erros, verificando como o sistema se comporta com vários usuários acessando ao mesmo tempo.
+Também foram aplicadas as etapas RED, GREEN e REFACTOR para identificar erros, corrigir o código e verificar seu funcionamento.
 
-**Etapa 4 — Decisão final:** Avaliação geral do desempenho do sistema e dos resultados dos testes. Também utilizei o site da Amazon como exemplo para avaliar o desempenho de um site real por meio do Lighthouse.
+### Etapa 2 — Segurança
 
+Foram realizados cinco testes para verificar o login, o acesso aos pedidos e a área administrativa. Com os resultados, foram identificadas falhas que permitem acessos sem autorização. Também foram propostos dois novos testes de segurança.
+
+### Etapa 3 — Desempenho
+
+Foram analisados testes com 10, 50, 100, 200 e 500 usuários simultâneos, observando a latência, a vazão e a taxa de erros.
+
+Também foi avaliado o desempenho no Desktop e no Mobile, utilizando as métricas Lighthouse, LCP, INP e CLS para verificar a velocidade de carregamento e a experiência do usuário.
+
+### Etapa 4 — Decisão final
+
+Foi realizada uma análise geral dos resultados para verificar se o sistema está preparado para entrar em produção.
+
+Também utilizei o site da Amazon como exemplo de comércio eletrônico para realizar um teste de desempenho com o Lighthouse.
