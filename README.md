@@ -10,7 +10,7 @@ O objetivo foi colocar em prática os conhecimentos sobre testes e qualidade de 
 - `test_desconto.py` — Arquivo com os testes unitários da função.
 - `Teste de Software.pdf` — Contém as respostas e os resultados da atividade.
 
-## Etapas realizadas
+## Etapas realizadas para os Testes
 
 ### Etapa 1 — TDD
 
